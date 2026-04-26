@@ -1,0 +1,8 @@
+# Ignorar o executável padrão do GCC
+a.out
+
+# Ignorar qualquer arquivo que termine em .o (objetos)
+*.o
+
+# Ignorar arquivos de configuração do VS Code (opcional)
+.vscode/
